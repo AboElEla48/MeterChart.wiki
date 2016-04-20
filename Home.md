@@ -17,3 +17,6 @@ MeterChart is drawn in 3 modes:
 
 ## Zero Mode
 ![Zero mode](https://github.com/AboElEla48/MeterChart/blob/master/Zero_Mode.PNG)
+
+## Show Tips on toolbar
+![](https://github.com/AboElEla48/MeterChart/blob/master/tooltip.PNG)
