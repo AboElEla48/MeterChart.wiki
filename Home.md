@@ -9,8 +9,11 @@ MeterChart is drawn in 3 modes:
 2. Min mode: when one of the bars value is less than the minimum drawing value of bar
 3. Zero mode: when one of the bars value is zero
 
+## Normal Mode
 ![Normal Mode](https://github.com/AboElEla48/MeterChart/blob/master/Normal%20mode.PNG)
 
+## Minimum Mode
 ![Min Mode](https://github.com/AboElEla48/MeterChart/blob/master/Min%20mode.PNG)
 
+## Zero Mode
 ![Zero mode](https://github.com/AboElEla48/MeterChart/blob/master/Zero_Mode.PNG)
